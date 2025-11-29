@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ketan — Motion Graphics & Video Editor</title>
+  <meta name="description" content="Portfolio of Ketan, a 17-year-old motion graphics and video editor. Showcase of motion graphics, anime edits, and podcast edits." />
+  <style>
+    :root{--accent:#6ee7b7;--bg:#0b0b0b;--muted:#9aa0a6;--card:#0f1113}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,system-ui,Segoe UI,Roboto,Arial;background:linear-gradient(180deg,#040404 0%, #0b0b0b 100%);color:#e8eef1}
+    a{color:var(--accent);text-decoration:none}
+    .container{max-width:1100px;margin:0 auto;padding:28px}
+    header{display:flex;align-items:center;justify-content:space-between;padding:10px 0}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:48px;height:48px;border-radius:8px;background:linear-gradient(135deg,#0ea5a6,#7c3aed);display:flex;align-items:center;justify-content:center;font-weight:700}
+    nav a{margin-left:18px;color:var(--muted);font-weight:600}
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;padding:36px 0}
+    .hero h1{font-size:36px;margin:0 0 12px}
+    .hero p{color:var(--muted);margin:0 0 18px}
+    .btn{background:var(--accent);color:#012;display:inline-block;padding:10px 14px;border-radius:8px;font-weight:700}
+    .reel{background:#000;border-radius:12px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.6)}
+    .hero-right{display:flex;flex-direction:column;gap:12px}
+    .meta{color:var(--muted);font-size:13px}
+    .section{padding:48px 0}
+    .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-radius:12px;padding:12px}
+    .project-thumb{height:160px;border-radius:10px;background-size:cover;background-position:center;cursor:pointer}
+    .project-title{margin:10px 0 0;font-weight:700}
+    .project-desc{color:var(--muted);font-size:13px}
+    .modal{position:fixed;inset:0;background:rgba(3,6,10,0.8);display:none;align-items:center;justify-content:center;padding:20px}
+    .modal.open{display:flex}
+    .modal-card{width:100%;max-width:1000px;background:var(--card);border-radius:12px;padding:16px}
+    .modal-close{float:right;color:var(--muted);cursor:pointer;font-weight:700}
+    .cols{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+    .process-step{background:rgba(255,255,255,0.02);padding:12px;border-radius:10px}
+    footer{padding:28px 0;color:var(--muted);font-size:13px}
+    @media (max-width:880px){.hero{grid-template-columns:1fr;}.hero-right{order:2}.reel{height:260px}.cols{grid-template-columns:1fr}.hero h1{font-size:28px}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand"><div class="logo">KE</div><div>
+        <div style="font-weight:800">Ketan</div>
+        <div style="font-size:12px;color:var(--muted)">17 | Motion Graphics & Video Editor</div>
+      </div></div>
+      <nav>
+        <a href="#portfolio">Work</a>
+        <a href="#process">Process</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div>
+        <h1>I help creators grow by delivering fast, high-quality, scroll-stopping videos.</h1>
+        <p>Motion graphics, anime edits, podcast edits — all crafted to captivate and engage.</p>
+        <a class="btn" href="#portfolio">See Work</a>
+        <div style="margin-top:18px;color:var(--muted);font-size:13px">Available for freelance • Last update: Nov 2025</div>
+      </div>
+
+      <div class="hero-right">
+        <div class="reel" style="height:260px">
+          <video controls autoplay loop muted>
+            <source src="https://drive.google.com/uc?export=download&id=12R_Rj_L2N0UxbWuBOCum12ZoH1aQ4sSa" type="video/mp4">
+            Your browser does not support video.
+          </video>
+        </div>
+        <div style="display:flex;gap:8px;justify-content:space-between">
+          <div class="meta">Services: Motion Graphics • Anime • Podcast</div>
+          <div><a class="btn" href="#contact">Hire Me</a></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="portfolio" class="section">
+      <h2 style="margin:0 0 12px">Featured Work</h2>
+      <div class="grid">
+        <div class="card"><div class="project-thumb" data-video="https://drive.google.com/uc?export=download&id=19uy-RzCAKeLvItKWeN94B_8Odv9O6xj7" onclick="openModal(this)" style="background-image:url('https://picsum.photos/seed/p1/800/450')"></div><div class="project-title">Motion Graphic 1</div><div class="project-desc">High-quality motion graphics with clean transitions.</div></div>
+        <div class="card"><div class="project-thumb" data-video="https://drive.google.com/uc?export=download&id=1cUrggI2ugfAHT5iG06itTXwJxqOTdhnM" onclick="openModal(this)" style="background-image:url('https://picsum.photos/seed/p2/800/450')"></div><div class="project-title">Motion Graphic 2</div><div class="project-desc">Dynamic text animations and smooth motion design.</div></div>
+        <div class="card"><div class="project-thumb" data-video="https://drive.google.com/uc?export=download&id=1aOdDw3FT_YXCkT_e0HjPge9OCzI--KYL" onclick="openModal(this)" style="background-image:url('https://picsum.photos/seed/p3/800/450')"></div><div class="project-title">Motion Graphic 3</div><div class="project-desc">Creative motion graphic sequence with visual effects.</div></div>
+        <div class="card"><div class="project-thumb" data-video="https://drive.google.com/uc?export=download&id=1Dy1giKp8uRj3g-Cq6QWlanCRJcO7VmSO" onclick="openModal(this)" style="background-image:url('https://picsum.photos/seed/p4/800/450')"></div><div class="project-title">Motion Graphic 4</div><div class="project-desc">Clean motion graphics and dynamic animation workflow.</div></div>
+        <div class="card"><div class="project-thumb" data-video="https://drive.google.com/uc?export=download&id=1VTpF8iXOnKhuFD5v_308qoQocq2xXR1b" onclick="openModal(this)" style="background-image:url('https://picsum.photos/seed/p5/800/450')"></div><div class="project-title">Motion Graphic 5</div><div class="project-desc">Advanced motion graphic effects and transitions.</div></div>
+        <div class="card"><div class="project-thumb" data-video="https://drive.google.com/uc?export=download&id=1V96b9c4FycgfLDcBHGAR4te8WruMfQ5d" onclick="openModal(this)" style="background-image:url('https://picsum.photos/seed/p6/800/450')"></div><div class="project-title">Podcast Edit</div><div class="project-desc">Clean podcast editing with smooth transitions and audio polish.</div></div>
+        <div class="card"><div class="project-thumb" data-video="https://drive.google.com/uc?export=download&id=1As4qZSyU3gUv5CXQklQuzMfWFu5jAxaL" onclick="openModal(this)" style="background-image:url('https://picsum.photos/seed/p7/800/450')"></div><div class="project-title">Anime Edit</div><div class="project-desc">Anime-style motion editing with dynamic visual flair.</div></div>
+      </div>
+    </section>
+
+    <section id="process" class="section">
+      <h2>How I Work</h2>
+      <div class="cols">
+        <div>
+          <div class="process-step"><strong>1. Brief</strong><div style="color:var(--muted);font-size:13px">We align on goals, style, and deadline.</div></div>
+          <div class="process-step"><strong>2. Rough Cut</strong><div style="color:var(--muted);font-size:13px">Initial motion structure and sequencing.</div></div>
+          <div class="process-step"><strong>3. Effects & Motion</strong><div style="color:var(--muted);font-size:13px">Add clean motion graphics, text animations, and AE polish.</div></div>
+        </div>
+        <div>
+          <div class="process-step"><strong>4. Color & Grade</strong><div style="color:var(--muted);font-size:13px">Cinematic color and visual style.</div></div>
+          <div class="process-step"><strong>5. Revisions</strong><div style="color:var(--muted);font-size:13px">Refine based on feedback (1–3 rounds).</div></div>
+          <div class="process-step"><strong>6. Delivery</strong><div style="color:var(--muted);font-size:13px">Export optimized videos for all platforms.</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>Contact</h2>
+      <div class="cols">
+        <div>
+          <p style="color:var(--muted)">Email me for quotes, availability, or collabs.</p>
+          <p><a href="mailto:YOUR_EMAIL">YOUR_EMAIL</a></p>
+          <p><a href="https://wa.me/WHATSAPP_NUMBER">Message on WhatsApp</a></p>
+          <a class="btn" href="mailto:YOUR_EMAIL?subject=Edit Project Inquiry">Get a Quote</a>
+        </div>
+        <div>
+          <form onsubmit="openMail(event)">
+            <label class="meta">Name</label><br>
+            <input required style="width:100%;padding:10px;margin:6px 0;border-radius:8px;border:0;background:#071018;color:#e8eef1">
+            <label class="meta">Project details</label><br>
+            <textarea required style="width:100%;padding:10px;margin:6px 0;border-radius:8px;border:0;background:#071018;color:#e8eef1;min-height:100px"></textarea>
+            <div style="margin-top:8px"><button class="btn" type="submit">Send Email</button></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+        <div>© Ketan — Motion Graphics & Video Editor</div>
+        <div style="color:var(--muted)">Built for free • Host on GitHub Pages / Netlify</div>
+      </div>
+    </footer>
+  </div>
+
+  <div id="modal" class="modal" onclick="closeModal(event)">
+    <div class="modal-card" onclick="event.stopPropagation()">
+      <div class="modal-close" onclick="closeModal()">×</div>
+      <div id="modalInner" style="min-height:360px"></div>
+    </div>
+  </div>
+
+  <script>
+    function openModal(el){
+      const url = el.getAttribute('data-video') || '';
+      const modal = document.getElementById('modal');
+      const inner = document.getElementById('modalInner');
+      inner.innerHTML = '<video controls autoplay style="width:100%;height:100%"><source src="'+url+'" type="video/mp4">Your browser does not support video.</video>';
+      modal.classList.add('open');
+    }
+    function closeModal(ev){
+      const modal = document.getElementById('modal');
+      modal.classList.remove('open');
+      document.getElementById('modalInner').innerHTML = '';
+    }
+    function openMail(e){
+      e.preventDefault();
+      const f = e.target;
+      const name = f.querySelector('input').value || 'Client';
+      const message = encodeURIComponent(f.querySelector('textarea').value || 'Hello');
+      window.location.href = 'mailto:YOUR_EMAIL?subject=' + encodeURIComponent('Project from '+name) + '&body=' + message;
+    }
+  </script>
+</body>
+</html>
